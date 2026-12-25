@@ -1,0 +1,21 @@
+// write a java program to find the GCD of two numbers using the while loop.
+
+import java.util.Scanner;
+public class Gcd {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first number : ");
+        int a = sc.nextInt();
+        System.out.print("Enter second number : ");
+        int b = sc.nextInt();
+        while (b != 0) {
+            int temp = b;
+            b = a%b;
+            a = temp;
+            
+        }
+        System.out.println("Gcd :"+a);
+        sc.close();
+    }
+    
+}
