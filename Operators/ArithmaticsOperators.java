@@ -1,6 +1,4 @@
 // arithmetic operator using 
-package Operators;
-
 public class ArithmaticsOperators {
     public static void main(String[] args) {
         final int a=10;
