@@ -1,7 +1,4 @@
 package Methods;
-
-import java.util.Scanner;
-
 public class Multiply {
     public static int mul(int a, int b){
         return  a+b;
