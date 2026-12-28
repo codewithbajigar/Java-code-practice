@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 // nesting method
 class Demo{
     void  first(){

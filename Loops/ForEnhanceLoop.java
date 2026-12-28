@@ -1,6 +1,6 @@
-package ExceptionHandling;
+package Loops;
 // Array
-public class Q1 {
+public class ForEnhanceLoop {
     public static void main(String[] args) {
         int[] arr = { 19,20,3,10,5,6};
         System.out.println(arr);

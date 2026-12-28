@@ -1,9 +1,6 @@
-package ExceptionHandling;
-
 import java.util.Vector;
-
 // vector
-public class Q9 {
+public class Vector {
     public static void main(String[] args) {
         Vector<Integer> v= new Vector<>();
         v.add(10);

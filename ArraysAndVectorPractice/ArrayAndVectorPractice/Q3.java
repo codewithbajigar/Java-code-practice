@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 // constructor
 class Students{
     Students(){

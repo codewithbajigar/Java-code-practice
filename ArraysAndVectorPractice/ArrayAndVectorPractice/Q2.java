@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 // class variable and method 
 class Calculator{
     int a = 10, b = 20;

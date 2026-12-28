@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 import java.util.*;
 class Array2d{
     public static void main(String a[]){

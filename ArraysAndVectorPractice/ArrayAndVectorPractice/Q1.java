@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 // Write a program to create a class and displayusing and student details using and object.
 class Student {
     int roll=101;

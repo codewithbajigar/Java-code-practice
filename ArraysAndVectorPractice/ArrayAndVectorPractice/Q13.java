@@ -1,4 +1,4 @@
-package ArraysPractice;
+package ArraysAndVectorPractice.ArrayAndVectorPractice;
 // class finalizer
 class Finalizer{
     protected  void finalizer() throws Throwable{
